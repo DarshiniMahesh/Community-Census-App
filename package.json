@@ -1,0 +1,10 @@
+{
+  "name": "census-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "user":   "cd User   && npm run dev",
+    "admin":  "cd admin  && npm run dev",
+    "sangha": "cd sangha && npm run dev"
+  }
+}
